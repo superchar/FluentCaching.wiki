@@ -1,1 +1,1 @@
-Welcome to the FluentCaching wiki!
+Welcome to the FluentCaching wiki! Here you will find more details information about fluent caching library API. 
