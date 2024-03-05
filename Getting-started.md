@@ -29,4 +29,4 @@ app.MapGet("/{cardId:guid}/card-items", (Guid cardId, ICache cache) => cache.Ret
 app.MapGet("/{userId:guid}/checkout-statistics",
     (Guid userId, ICache cache) => cache.RetrieveAsync<UserCheckoutStatistics>(userId));
 ```
-Samples are available [here ](https://github.com/superchar/FluentCaching/tree/main/samples). 
+Samples are available [here](https://github.com/superchar/FluentCaching/tree/main/samples). 
